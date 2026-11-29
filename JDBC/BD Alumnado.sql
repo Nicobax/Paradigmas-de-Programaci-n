@@ -1,0 +1,14 @@
+CREATE DATABASE Alumnado;
+USE Alumnado;
+
+CREATE TABLE Alumnos(
+Cuenta INT PRIMARY KEY NOT NULL,
+Paterno VARCHAR (15) NOT NULL,
+Materno VARCHAR (15) NOT NULL,
+Nombre VARCHAR (20) NOT NULL,
+Direccion VARCHAR (30) NOT NULL,
+Telefono VARCHAR (20) NOT NULL,
+Licenciatura VARCHAR (20) NOT NULL,
+Semestre VARCHAR (20) NOT NULL);
+
+SELECT * FROM Alumnos;
